@@ -8,3 +8,4 @@
 
 ## github 작성 팁
 * [팁 보러가기](https://github.com/watrtdc/Just_Start_Github/wiki/Github-Tips)
+***
