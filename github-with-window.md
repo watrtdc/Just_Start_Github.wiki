@@ -15,7 +15,7 @@
 
 * 반대로 컴퓨터에서 작성한 코드를 인터넷에 동기화 해주어야 하는데, 이는 다음과 같은 방법으로 진행하면 된다.
 * 새로운 저장소(repository)를 만들면 아래의 화면에서 Summary(필수)와 Description(선택)을 작성하여 Commit 해주면 된다.
-* 마지막으로 publishing branch(Push origin)을 눌러 제출한 Commit을 동기화 해주면된다. 
+* 마지막으로 publish branch(Push origin)을 눌러 제출한 Commit을 동기화 해주면된다. 
 
 ![](https://user-images.githubusercontent.com/23427825/36900959-a7a9bd6c-1e68-11e8-9946-67342ee482e3.JPG)
 ***
