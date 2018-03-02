@@ -6,5 +6,5 @@
 * [윈도우에서 사용하기](https://github.com/watrtdc/HowGit/wiki/github-with-window)
 ***
 
-## github 팁 보러가기 
-
+## github 작성 팁
+* [팁보러가기](https://github.com/watrtdc/Just_Start_Github/wiki/Github-Tips)
